@@ -7,7 +7,7 @@ interface InfoOverlayProps {
 }
 
 const NAME_TEXT = 'Le Thanh An';
-const TITLE_TEXT = 'Full Stack Engineer';
+const TITLE_TEXT = 'Software Engineer';
 const MULTIPLIER = 1;
 
 const InfoOverlay: React.FC<InfoOverlayProps> = ({ visible }) => {
